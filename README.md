@@ -294,5 +294,5 @@ To adapt this website for an actual dental clinic client:
 
 ## 📄 License & Attribution
 
-Designed and developed by the **Senior Healthcare Web Development & UI/UX Team**.  
+Designed and developed by the **Mayank Kumar**.  
 All sample imagery is provided via high-resolution Unsplash medical photography under the Unsplash License. Suitable for commercial customization and production deployment.
